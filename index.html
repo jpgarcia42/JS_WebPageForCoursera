@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/code.js"></script>
+  </head>
+
+  <body>
+    <div id="image">Hover over an image below to display here.</div>
+
+    <!-- O caminho deve começar com a pasta 'images/' -->
+    <img
+      class="preview"
+      alt="My Stilish Leopoldo"
+      src="images/bacon.jpeg"
+      onmouseover="upDate(this)"
+      onmouseout="unDo()"
+    />
+    <img
+      class="preview"
+      alt="With My Boy"
+      src="images/bacon2.jpeg"
+      onmouseover="upDate(this)"
+      onmouseout="unDo()"
+    />
+    <img
+      class="preview"
+      alt="Young Puppy"
+      src="images/bacon3.jpeg"
+      onmouseover="upDate(this)"
+      onmouseout="unDo()"
+    />
+  </body>
+</html>
